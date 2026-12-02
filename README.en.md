@@ -1,18 +1,23 @@
-> **⏸️ Paused** · Last commit: 2026-04-13 (about 5 months ago)
->
-> The extension prototype has validated its core idea (three monitoring modes + virtual diff) and is functional; there is no clear new requirement on the schedule yet.
-
 <div align="center">
+
+<img src="images/icon.png" alt="Cursor AI Monitor Pro" width="96">
 
 # Cursor AI Monitor Pro
 
-**See in real time which files the Cursor AI Agent is modifying — watch code changes as they happen, the way Cline does**
-
-![version](https://img.shields.io/badge/version-0.2.1-3b82f6?style=flat-square) ![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.105.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-5.3-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
 [简体中文](README.md) · **English**
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.2.1-3b82f6?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.105.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.3-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-263146?style=flat-square)
+
+**VS Code extension: monitors files modified by Cursor AI Agent in real time and displays a live virtual Diff**
+
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived** — This repository is archived and read-only for historical reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
 
